@@ -1,0 +1,953 @@
+{
+  "violations": [
+    {
+      "id": "alert_1775441953782",
+      "level": "critical",
+      "rule": "consecutive_losses",
+      "message": "3 consecutive losses detected",
+      "agentName": "Breakout Blake",
+      "timestamp": "2026-04-06T02:19:13.782Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775441941273",
+      "level": "critical",
+      "rule": "consecutive_losses",
+      "message": "3 consecutive losses detected",
+      "agentName": "Reversal Rita",
+      "timestamp": "2026-04-06T02:19:01.273Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775441916110",
+      "level": "critical",
+      "rule": "consecutive_losses",
+      "message": "4 consecutive losses detected",
+      "agentName": "Breakout Blake",
+      "timestamp": "2026-04-06T02:18:36.110Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775441916095",
+      "level": "warning",
+      "rule": "low_win_rate",
+      "message": "Win rate 40.0% is below minimum",
+      "agentName": "Reversal Rita",
+      "timestamp": "2026-04-06T02:18:36.095Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775441903421",
+      "level": "critical",
+      "rule": "consecutive_losses",
+      "message": "3 consecutive losses detected",
+      "agentName": "Reversal Rita",
+      "timestamp": "2026-04-06T02:18:23.421Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775441903408",
+      "level": "warning",
+      "rule": "low_win_rate",
+      "message": "Win rate 27.3% is below minimum",
+      "agentName": "Momentum Max",
+      "timestamp": "2026-04-06T02:18:23.408Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775441865562",
+      "level": "warning",
+      "rule": "directional_bias",
+      "message": "CALL bias detected (92%)",
+      "agentName": "Reversal Rita",
+      "timestamp": "2026-04-06T02:17:45.562Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775441860513",
+      "level": "critical",
+      "rule": "consecutive_losses",
+      "message": "3 consecutive losses detected",
+      "agentName": "Adaptive Alex",
+      "timestamp": "2026-04-06T02:17:40.513Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775441852850",
+      "level": "warning",
+      "rule": "directional_bias",
+      "message": "CALL bias detected (87%)",
+      "agentName": "Reversal Rita",
+      "timestamp": "2026-04-06T02:17:32.850Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775441852835",
+      "level": "critical",
+      "rule": "consecutive_losses",
+      "message": "3 consecutive losses detected",
+      "agentName": "Momentum Max",
+      "timestamp": "2026-04-06T02:17:32.835Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775441827458",
+      "level": "warning",
+      "rule": "low_win_rate",
+      "message": "Win rate 41.2% is below minimum",
+      "agentName": "Breakout Blake",
+      "timestamp": "2026-04-06T02:17:07.458Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775441827427",
+      "level": "warning",
+      "rule": "low_win_rate",
+      "message": "Win rate 42.1% is below minimum",
+      "agentName": "Reversal Rita",
+      "timestamp": "2026-04-06T02:17:07.427Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775441822462",
+      "level": "warning",
+      "rule": "low_win_rate",
+      "message": "Win rate 27.3% is below minimum",
+      "agentName": "Adaptive Alex",
+      "timestamp": "2026-04-06T02:17:02.462Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775441814886",
+      "level": "critical",
+      "rule": "consecutive_losses",
+      "message": "3 consecutive losses detected",
+      "agentName": "Reversal Rita",
+      "timestamp": "2026-04-06T02:16:54.886Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775441814867",
+      "level": "warning",
+      "rule": "directional_bias",
+      "message": "CALL bias detected (90%)",
+      "agentName": "Momentum Max",
+      "timestamp": "2026-04-06T02:16:54.867Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775441802000",
+      "level": "critical",
+      "rule": "consecutive_losses",
+      "message": "3 consecutive losses detected",
+      "agentName": "Reversal Rita",
+      "timestamp": "2026-04-06T02:16:42.000Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775441748020",
+      "level": "critical",
+      "rule": "consecutive_losses",
+      "message": "3 consecutive losses detected",
+      "agentName": "Momentum Max",
+      "timestamp": "2026-04-06T02:15:48.020Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775441710071",
+      "level": "warning",
+      "rule": "low_win_rate",
+      "message": "Win rate 38.5% is below minimum",
+      "agentName": "Breakout Blake",
+      "timestamp": "2026-04-06T02:15:10.071Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775441685130",
+      "level": "warning",
+      "rule": "low_win_rate",
+      "message": "Win rate 40.0% is below minimum",
+      "agentName": "Breakout Blake",
+      "timestamp": "2026-04-06T02:14:45.130Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775441659892",
+      "level": "warning",
+      "rule": "low_win_rate",
+      "message": "Win rate 43.8% is below minimum",
+      "agentName": "Breakout Blake",
+      "timestamp": "2026-04-06T02:14:19.892Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775441609588",
+      "level": "critical",
+      "rule": "consecutive_losses",
+      "message": "5 consecutive losses detected",
+      "agentName": "Reversal Rita",
+      "timestamp": "2026-04-06T02:13:29.588Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775441596951",
+      "level": "warning",
+      "rule": "low_win_rate",
+      "message": "Win rate 40.0% is below minimum",
+      "agentName": "Reversal Rita",
+      "timestamp": "2026-04-06T02:13:16.951Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775441571585",
+      "level": "critical",
+      "rule": "consecutive_losses",
+      "message": "4 consecutive losses detected",
+      "agentName": "Momentum Max",
+      "timestamp": "2026-04-06T02:12:51.585Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775441558618",
+      "level": "critical",
+      "rule": "consecutive_losses",
+      "message": "4 consecutive losses detected",
+      "agentName": "Momentum Max",
+      "timestamp": "2026-04-06T02:12:38.618Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775441099603",
+      "level": "critical",
+      "rule": "consecutive_losses",
+      "message": "3 consecutive losses detected",
+      "agentName": "Reversal Rita",
+      "timestamp": "2026-04-06T02:04:59.603Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775441024110",
+      "level": "critical",
+      "rule": "consecutive_losses",
+      "message": "4 consecutive losses detected",
+      "agentName": "Reversal Rita",
+      "timestamp": "2026-04-06T02:03:44.110Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775440986279",
+      "level": "critical",
+      "rule": "consecutive_losses",
+      "message": "4 consecutive losses detected",
+      "agentName": "Breakout Blake",
+      "timestamp": "2026-04-06T02:03:06.279Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775440960809",
+      "level": "warning",
+      "rule": "low_win_rate",
+      "message": "Win rate 36.4% is below minimum",
+      "agentName": "Reversal Rita",
+      "timestamp": "2026-04-06T02:02:40.809Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775440948323",
+      "level": "critical",
+      "rule": "consecutive_losses",
+      "message": "4 consecutive losses detected",
+      "agentName": "Breakout Blake",
+      "timestamp": "2026-04-06T02:02:28.323Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775440935933",
+      "level": "warning",
+      "rule": "directional_bias",
+      "message": "CALL bias detected (91%)",
+      "agentName": "Reversal Rita",
+      "timestamp": "2026-04-06T02:02:15.933Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775440923218",
+      "level": "critical",
+      "rule": "consecutive_losses",
+      "message": "4 consecutive losses detected",
+      "agentName": "Momentum Max",
+      "timestamp": "2026-04-06T02:02:03.218Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775440897978",
+      "level": "warning",
+      "rule": "low_win_rate",
+      "message": "Win rate 29.4% is below minimum",
+      "agentName": "Breakout Blake",
+      "timestamp": "2026-04-06T02:01:37.978Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775440872717",
+      "level": "warning",
+      "rule": "low_win_rate",
+      "message": "Win rate 37.5% is below minimum",
+      "agentName": "Breakout Blake",
+      "timestamp": "2026-04-06T02:01:12.717Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775440866853",
+      "level": "warning",
+      "rule": "directional_bias",
+      "message": "CALL bias detected (90%)",
+      "agentName": "Adaptive Alex",
+      "timestamp": "2026-04-06T02:01:06.853Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775440841702",
+      "level": "warning",
+      "rule": "low_win_rate",
+      "message": "Win rate 30.0% is below minimum",
+      "agentName": "Adaptive Alex",
+      "timestamp": "2026-04-06T02:00:41.702Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775440822355",
+      "level": "warning",
+      "rule": "low_win_rate",
+      "message": "Win rate 43.8% is below minimum",
+      "agentName": "Breakout Blake",
+      "timestamp": "2026-04-06T02:00:22.355Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775440822345",
+      "level": "warning",
+      "rule": "low_win_rate",
+      "message": "Win rate 44.4% is below minimum",
+      "agentName": "Reversal Rita",
+      "timestamp": "2026-04-06T02:00:22.345Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775440809614",
+      "level": "warning",
+      "rule": "low_win_rate",
+      "message": "Win rate 31.6% is below minimum",
+      "agentName": "Reversal Rita",
+      "timestamp": "2026-04-06T02:00:09.614Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775440809614",
+      "level": "critical",
+      "rule": "consecutive_losses",
+      "message": "3 consecutive losses detected",
+      "agentName": "Reversal Rita",
+      "timestamp": "2026-04-06T02:00:09.614Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775439923234",
+      "level": "critical",
+      "rule": "consecutive_losses",
+      "message": "3 consecutive losses detected",
+      "agentName": "Momentum Max",
+      "timestamp": "2026-04-06T01:45:23.234Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775439873194",
+      "level": "critical",
+      "rule": "consecutive_losses",
+      "message": "3 consecutive losses detected",
+      "agentName": "Momentum Max",
+      "timestamp": "2026-04-06T01:44:33.194Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775439848234",
+      "level": "warning",
+      "rule": "low_win_rate",
+      "message": "Win rate 38.5% is below minimum",
+      "agentName": "Reversal Rita",
+      "timestamp": "2026-04-06T01:44:08.234Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775439823041",
+      "level": "warning",
+      "rule": "low_win_rate",
+      "message": "Win rate 23.1% is below minimum",
+      "agentName": "Breakout Blake",
+      "timestamp": "2026-04-06T01:43:43.041Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775439797912",
+      "level": "warning",
+      "rule": "low_win_rate",
+      "message": "Win rate 42.1% is below minimum",
+      "agentName": "Breakout Blake",
+      "timestamp": "2026-04-06T01:43:17.912Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775439785170",
+      "level": "warning",
+      "rule": "low_win_rate",
+      "message": "Win rate 36.8% is below minimum",
+      "agentName": "Reversal Rita",
+      "timestamp": "2026-04-06T01:43:05.170Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775439766630",
+      "level": "critical",
+      "rule": "consecutive_losses",
+      "message": "3 consecutive losses detected",
+      "agentName": "Adaptive Alex",
+      "timestamp": "2026-04-06T01:42:46.630Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775439747117",
+      "level": "warning",
+      "rule": "low_win_rate",
+      "message": "Win rate 33.3% is below minimum",
+      "agentName": "Reversal Rita",
+      "timestamp": "2026-04-06T01:42:27.117Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775439710393",
+      "level": "critical",
+      "rule": "consecutive_losses",
+      "message": "5 consecutive losses detected",
+      "agentName": "Adaptive Alex",
+      "timestamp": "2026-04-06T01:41:50.393Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775439703629",
+      "level": "warning",
+      "rule": "low_win_rate",
+      "message": "Win rate 43.8% is below minimum",
+      "agentName": "Breakout Blake",
+      "timestamp": "2026-04-06T01:41:43.629Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775439678171",
+      "level": "warning",
+      "rule": "low_win_rate",
+      "message": "Win rate 42.1% is below minimum",
+      "agentName": "Breakout Blake",
+      "timestamp": "2026-04-06T01:41:18.171Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775439678139",
+      "level": "critical",
+      "rule": "consecutive_losses",
+      "message": "3 consecutive losses detected",
+      "agentName": "Momentum Max",
+      "timestamp": "2026-04-06T01:41:18.139Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775439416466",
+      "level": "critical",
+      "rule": "consecutive_losses",
+      "message": "3 consecutive losses detected",
+      "agentName": "Safe Sam",
+      "timestamp": "2026-04-06T01:36:56.466Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775439416444",
+      "level": "critical",
+      "rule": "consecutive_losses",
+      "message": "3 consecutive losses detected",
+      "agentName": "Reversal Rita",
+      "timestamp": "2026-04-06T01:36:56.444Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775439391350",
+      "level": "warning",
+      "rule": "low_win_rate",
+      "message": "Win rate 35.7% is below minimum",
+      "agentName": "Reversal Rita",
+      "timestamp": "2026-04-06T01:36:31.350Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775439353642",
+      "level": "critical",
+      "rule": "consecutive_losses",
+      "message": "4 consecutive losses detected",
+      "agentName": "Momentum Max",
+      "timestamp": "2026-04-06T01:35:53.642Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775439341071",
+      "level": "critical",
+      "rule": "consecutive_losses",
+      "message": "3 consecutive losses detected",
+      "agentName": "Breakout Blake",
+      "timestamp": "2026-04-06T01:35:41.071Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775439328431",
+      "level": "critical",
+      "rule": "consecutive_losses",
+      "message": "4 consecutive losses detected",
+      "agentName": "Reversal Rita",
+      "timestamp": "2026-04-06T01:35:28.431Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775439278486",
+      "level": "warning",
+      "rule": "low_win_rate",
+      "message": "Win rate 33.3% is below minimum",
+      "agentName": "Breakout Blake",
+      "timestamp": "2026-04-06T01:34:38.486Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775439253354",
+      "level": "warning",
+      "rule": "low_win_rate",
+      "message": "Win rate 30.0% is below minimum",
+      "agentName": "Breakout Blake",
+      "timestamp": "2026-04-06T01:34:13.354Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775439240659",
+      "level": "warning",
+      "rule": "low_win_rate",
+      "message": "Win rate 35.0% is below minimum",
+      "agentName": "Reversal Rita",
+      "timestamp": "2026-04-06T01:34:00.659Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775439228023",
+      "level": "warning",
+      "rule": "low_win_rate",
+      "message": "Win rate 36.4% is below minimum",
+      "agentName": "Breakout Blake",
+      "timestamp": "2026-04-06T01:33:48.023Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775439228010",
+      "level": "warning",
+      "rule": "low_win_rate",
+      "message": "Win rate 42.1% is below minimum",
+      "agentName": "Reversal Rita",
+      "timestamp": "2026-04-06T01:33:48.010Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775439202740",
+      "level": "warning",
+      "rule": "low_win_rate",
+      "message": "Win rate 44.4% is below minimum",
+      "agentName": "Breakout Blake",
+      "timestamp": "2026-04-06T01:33:22.740Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775439148232",
+      "level": "warning",
+      "rule": "low_win_rate",
+      "message": "Win rate 43.8% is below minimum",
+      "agentName": "Breakout Blake",
+      "timestamp": "2026-04-06T01:32:28.232Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775439148200",
+      "level": "critical",
+      "rule": "consecutive_losses",
+      "message": "4 consecutive losses detected",
+      "agentName": "Momentum Max",
+      "timestamp": "2026-04-06T01:32:28.200Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775439135490",
+      "level": "warning",
+      "rule": "low_win_rate",
+      "message": "Win rate 37.5% is below minimum",
+      "agentName": "Breakout Blake",
+      "timestamp": "2026-04-06T01:32:15.490Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775439135466",
+      "level": "critical",
+      "rule": "consecutive_losses",
+      "message": "3 consecutive losses detected",
+      "agentName": "Momentum Max",
+      "timestamp": "2026-04-06T01:32:15.466Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775439122783",
+      "level": "warning",
+      "rule": "low_win_rate",
+      "message": "Win rate 30.0% is below minimum",
+      "agentName": "Reversal Rita",
+      "timestamp": "2026-04-06T01:32:02.783Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775439091458",
+      "level": "critical",
+      "rule": "consecutive_losses",
+      "message": "4 consecutive losses detected",
+      "agentName": "Adaptive Alex",
+      "timestamp": "2026-04-06T01:31:31.458Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775439084658",
+      "level": "warning",
+      "rule": "low_win_rate",
+      "message": "Win rate 25.0% is below minimum",
+      "agentName": "Breakout Blake",
+      "timestamp": "2026-04-06T01:31:24.658Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775439084658",
+      "level": "critical",
+      "rule": "consecutive_losses",
+      "message": "8 consecutive losses detected",
+      "agentName": "Breakout Blake",
+      "timestamp": "2026-04-06T01:31:24.658Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775439040917",
+      "level": "critical",
+      "rule": "consecutive_losses",
+      "message": "3 consecutive losses detected",
+      "agentName": "Breakout Blake",
+      "timestamp": "2026-04-06T01:30:40.917Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775439003736",
+      "level": "critical",
+      "rule": "consecutive_losses",
+      "message": "3 consecutive losses detected",
+      "agentName": "Momentum Max",
+      "timestamp": "2026-04-06T01:30:03.736Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775439002948",
+      "level": "warning",
+      "rule": "low_win_rate",
+      "message": "Win rate 40.0% is below minimum",
+      "agentName": "Breakout Blake",
+      "timestamp": "2026-04-06T01:30:02.948Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775438991051",
+      "level": "critical",
+      "rule": "consecutive_losses",
+      "message": "3 consecutive losses detected",
+      "agentName": "Momentum Max",
+      "timestamp": "2026-04-06T01:29:51.051Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775438990272",
+      "level": "warning",
+      "rule": "low_win_rate",
+      "message": "Win rate 37.5% is below minimum",
+      "agentName": "Breakout Blake",
+      "timestamp": "2026-04-06T01:29:50.273Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775438971479",
+      "level": "warning",
+      "rule": "low_win_rate",
+      "message": "Win rate 33.3% is below minimum",
+      "agentName": "Reversal Rita",
+      "timestamp": "2026-04-06T01:29:31.479Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775438941682",
+      "level": "critical",
+      "rule": "consecutive_losses",
+      "message": "3 consecutive losses detected",
+      "agentName": "Momentum Max",
+      "timestamp": "2026-04-06T01:29:01.682Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775438939134",
+      "level": "warning",
+      "rule": "low_win_rate",
+      "message": "Win rate 33.3% is below minimum",
+      "agentName": "Reversal Rita",
+      "timestamp": "2026-04-06T01:28:59.134Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775438888729",
+      "level": "warning",
+      "rule": "low_win_rate",
+      "message": "Win rate 40.0% is below minimum",
+      "agentName": "Reversal Rita",
+      "timestamp": "2026-04-06T01:28:08.729Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775438888729",
+      "level": "critical",
+      "rule": "consecutive_losses",
+      "message": "4 consecutive losses detected",
+      "agentName": "Reversal Rita",
+      "timestamp": "2026-04-06T01:28:08.729Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775438821758",
+      "level": "warning",
+      "rule": "low_win_rate",
+      "message": "Win rate 16.7% is below minimum",
+      "agentName": "Breakout Blake",
+      "timestamp": "2026-04-06T01:27:01.758Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775438749021",
+      "level": "critical",
+      "rule": "consecutive_losses",
+      "message": "5 consecutive losses detected",
+      "agentName": "Momentum Max",
+      "timestamp": "2026-04-06T01:25:49.021Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775437500965",
+      "level": "critical",
+      "rule": "consecutive_losses",
+      "message": "4 consecutive losses detected",
+      "agentName": "Breakout Blake",
+      "timestamp": "2026-04-06T01:05:00.965Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775437408133",
+      "level": "warning",
+      "rule": "low_win_rate",
+      "message": "Win rate 36.4% is below minimum",
+      "agentName": "Reversal Rita",
+      "timestamp": "2026-04-06T01:03:28.133Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775437399876",
+      "level": "warning",
+      "rule": "low_win_rate",
+      "message": "Win rate 30.8% is below minimum",
+      "agentName": "Breakout Blake",
+      "timestamp": "2026-04-06T01:03:19.876Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775437399876",
+      "level": "critical",
+      "rule": "consecutive_losses",
+      "message": "4 consecutive losses detected",
+      "agentName": "Breakout Blake",
+      "timestamp": "2026-04-06T01:03:19.876Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775437393918",
+      "level": "warning",
+      "rule": "directional_bias",
+      "message": "CALL bias detected (92%)",
+      "agentName": "Reversal Rita",
+      "timestamp": "2026-04-06T01:03:13.918Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775437380567",
+      "level": "warning",
+      "rule": "low_win_rate",
+      "message": "Win rate 42.9% is below minimum",
+      "agentName": "Reversal Rita",
+      "timestamp": "2026-04-06T01:03:00.567Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775437369587",
+      "level": "warning",
+      "rule": "directional_bias",
+      "message": "CALL bias detected (91%)",
+      "agentName": "Breakout Blake",
+      "timestamp": "2026-04-06T01:02:49.587Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775437325408",
+      "level": "critical",
+      "rule": "consecutive_losses",
+      "message": "4 consecutive losses detected",
+      "agentName": "Momentum Max",
+      "timestamp": "2026-04-06T01:02:05.408Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775437271414",
+      "level": "critical",
+      "rule": "consecutive_losses",
+      "message": "3 consecutive losses detected",
+      "agentName": "Momentum Max",
+      "timestamp": "2026-04-06T01:01:11.414Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775437258939",
+      "level": "critical",
+      "rule": "consecutive_losses",
+      "message": "3 consecutive losses detected",
+      "agentName": "Momentum Max",
+      "timestamp": "2026-04-06T01:00:58.939Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775437232999",
+      "level": "warning",
+      "rule": "low_win_rate",
+      "message": "Win rate 35.0% is below minimum",
+      "agentName": "Reversal Rita",
+      "timestamp": "2026-04-06T01:00:32.999Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775437220578",
+      "level": "critical",
+      "rule": "consecutive_losses",
+      "message": "8 consecutive losses detected",
+      "agentName": "Breakout Blake",
+      "timestamp": "2026-04-06T01:00:20.578Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775437219656",
+      "level": "critical",
+      "rule": "consecutive_losses",
+      "message": "4 consecutive losses detected",
+      "agentName": "Adaptive Alex",
+      "timestamp": "2026-04-06T01:00:19.656Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775437208113",
+      "level": "warning",
+      "rule": "low_win_rate",
+      "message": "Win rate 33.3% is below minimum",
+      "agentName": "Reversal Rita",
+      "timestamp": "2026-04-06T01:00:08.113Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775437207264",
+      "level": "critical",
+      "rule": "consecutive_losses",
+      "message": "3 consecutive losses detected",
+      "agentName": "Momentum Max",
+      "timestamp": "2026-04-06T01:00:07.264Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775437195650",
+      "level": "warning",
+      "rule": "low_win_rate",
+      "message": "Win rate 40.0% is below minimum",
+      "agentName": "Breakout Blake",
+      "timestamp": "2026-04-06T00:59:55.650Z",
+      "acknowledged": false
+    },
+    {
+      "id": "alert_1775437182146",
+      "level": "critical",
+      "rule": "consecutive_losses",
+      "message": "3 consecutive losses detected",
+      "agentName": "Momentum Max",
+      "timestamp": "2026-04-06T00:59:42.146Z",
+      "acknowledged": false
+    }
+  ],
+  "agentFlags": {
+    "Momentum Max": {
+      "consecutiveLosses": 1,
+      "halted": false,
+      "warnings": 20
+    },
+    "Reversal Rita": {
+      "consecutiveLosses": 1,
+      "halted": false,
+      "warnings": 291
+    },
+    "Safe Sam": {
+      "consecutiveLosses": 1,
+      "halted": false,
+      "warnings": 6
+    },
+    "Adaptive Alex": {
+      "consecutiveLosses": 0,
+      "halted": false,
+      "warnings": 32
+    },
+    "Breakout Blake": {
+      "consecutiveLosses": 0,
+      "halted": false,
+      "warnings": 1630
+    },
+    "Volume Breakout Vic": {
+      "consecutiveLosses": 0,
+      "halted": false,
+      "warnings": 1569
+    },
+    "Squeeze Sarah": {
+      "consecutiveLosses": 1,
+      "halted": false,
+      "warnings": 278
+    },
+    "Range Break Ray": {
+      "consecutiveLosses": 2,
+      "halted": false,
+      "warnings": 1379
+    }
+  },
+  "stats": {
+    "totalChecks": 9730,
+    "alertsRaised": 9649,
+    "violationsBlocked": 0,
+    "lastCheck": "2026-04-06T16:59:10.463Z"
+  },
+  "lastUpdated": "2026-04-06T16:59:12.195Z"
+}

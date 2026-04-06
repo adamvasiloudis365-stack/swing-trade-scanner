@@ -1,0 +1,1674 @@
+{
+  "knowledgeBase": {
+    "iv": {
+      "buckets": {
+        "LOW(<30%)": {
+          "wins": 8749,
+          "losses": 21252
+        },
+        "MID(30-60%)": {
+          "wins": 8776,
+          "losses": 18013
+        },
+        "HIGH(60-80%)": {
+          "wins": 1433,
+          "losses": 2897
+        },
+        "EXTREME(>80%)": {
+          "wins": 828,
+          "losses": 1286
+        }
+      },
+      "avgIVAtEntry": 0.38727202404362565,
+      "avgIVAtExit": 0.3947334803732763,
+      "trendSamples": [],
+      "expandingWinRate": 25.09978676348367,
+      "contractingWinRate": 37.11280658842494,
+      "samplesAnalyzed": 4768
+    },
+    "greeks": {
+      "deltaRangeBuckets": {
+        "0.5-0.6": {
+          "wins": 17245,
+          "losses": 39810
+        },
+        "0.6-0.7": {
+          "wins": 2202,
+          "losses": 3918
+        },
+        "0.7-0.9": {
+          "wins": 56,
+          "losses": 150
+        }
+      },
+      "dteBuckets": {
+        ">15d": {
+          "wins": 13622,
+          "losses": 2404,
+          "totalReturn": 71916.86000000095,
+          "count": 16026
+        },
+        "10-15d": {
+          "wins": 2343,
+          "losses": 5503,
+          "totalReturn": 20579.81999999998,
+          "count": 7846
+        },
+        "1-5d": {
+          "wins": 1252,
+          "losses": 23709,
+          "totalReturn": -46776.82000000206,
+          "count": 24961
+        },
+        "5-10d": {
+          "wins": 2286,
+          "losses": 12262,
+          "totalReturn": 2962.9099999999594,
+          "count": 14548
+        }
+      },
+      "gammaSamples": [],
+      "idealDeltaRange": "0.6-0.7",
+      "bestDTE": ">15d",
+      "samplesAnalyzed": 4762
+    },
+    "sectors": {
+      "performance": {
+        "ConsumerDiscretionary": {
+          "wins": 2511,
+          "losses": 5167,
+          "totalReturn": 7446.000000000003,
+          "recentWins": 2160,
+          "recentLosses": 5518,
+          "tickersStudied": 544
+        },
+        "Energy": {
+          "wins": 1720,
+          "losses": 3518,
+          "totalReturn": 16151.85,
+          "recentWins": 1873,
+          "recentLosses": 3365,
+          "tickersStudied": 430
+        },
+        "ConsumerStaples": {
+          "wins": 967,
+          "losses": 2159,
+          "totalReturn": 5274.730000000001,
+          "recentWins": 927,
+          "recentLosses": 2199,
+          "tickersStudied": 284
+        },
+        "CommunicationServices": {
+          "wins": 817,
+          "losses": 1496,
+          "totalReturn": 3583.3599999999997,
+          "recentWins": 872,
+          "recentLosses": 1441,
+          "tickersStudied": 208
+        },
+        "Technology": {
+          "wins": 4954,
+          "losses": 12240,
+          "totalReturn": 27081.780000000046,
+          "recentWins": 5597,
+          "recentLosses": 11597,
+          "tickersStudied": 1106
+        },
+        "RealEstate": {
+          "wins": 360,
+          "losses": 789,
+          "totalReturn": 1603.310000000002,
+          "recentWins": 253,
+          "recentLosses": 896,
+          "tickersStudied": 119
+        },
+        "Utilities": {
+          "wins": 154,
+          "losses": 82,
+          "totalReturn": 919.03,
+          "recentWins": 150,
+          "recentLosses": 86,
+          "tickersStudied": 62
+        },
+        "Healthcare": {
+          "wins": 2471,
+          "losses": 6399,
+          "totalReturn": 2782.939999999999,
+          "recentWins": 2553,
+          "recentLosses": 6317,
+          "tickersStudied": 632
+        },
+        "Industrials": {
+          "wins": 1983,
+          "losses": 4207,
+          "totalReturn": 10471.429999999986,
+          "recentWins": 1593,
+          "recentLosses": 4597,
+          "tickersStudied": 483
+        },
+        "Materials": {
+          "wins": 1909,
+          "losses": 2964,
+          "totalReturn": 17612.809999999983,
+          "recentWins": 1892,
+          "recentLosses": 2981,
+          "tickersStudied": 359
+        },
+        "Financials": {
+          "wins": 1822,
+          "losses": 4435,
+          "totalReturn": -77.4300000000064,
+          "recentWins": 1670,
+          "recentLosses": 4587,
+          "tickersStudied": 521
+        }
+      },
+      "ranking": [
+        {
+          "sector": "Utilities",
+          "winRate": 63.6,
+          "totalTrades": 236,
+          "avgReturn": 14.82,
+          "tickersStudied": 62
+        },
+        {
+          "sector": "Materials",
+          "winRate": 38.8,
+          "totalTrades": 4873,
+          "avgReturn": 49.06,
+          "tickersStudied": 359
+        },
+        {
+          "sector": "CommunicationServices",
+          "winRate": 37.7,
+          "totalTrades": 2313,
+          "avgReturn": 17.23,
+          "tickersStudied": 208
+        },
+        {
+          "sector": "Energy",
+          "winRate": 35.8,
+          "totalTrades": 5238,
+          "avgReturn": 37.56,
+          "tickersStudied": 430
+        },
+        {
+          "sector": "Technology",
+          "winRate": 32.6,
+          "totalTrades": 17194,
+          "avgReturn": 24.49,
+          "tickersStudied": 1106
+        },
+        {
+          "sector": "ConsumerStaples",
+          "winRate": 29.7,
+          "totalTrades": 3126,
+          "avgReturn": 18.57,
+          "tickersStudied": 284
+        },
+        {
+          "sector": "Healthcare",
+          "winRate": 28.8,
+          "totalTrades": 8870,
+          "avgReturn": 4.4,
+          "tickersStudied": 632
+        },
+        {
+          "sector": "ConsumerDiscretionary",
+          "winRate": 28.1,
+          "totalTrades": 7678,
+          "avgReturn": 13.69,
+          "tickersStudied": 544
+        },
+        {
+          "sector": "Financials",
+          "winRate": 26.7,
+          "totalTrades": 6257,
+          "avgReturn": -0.15,
+          "tickersStudied": 521
+        },
+        {
+          "sector": "Industrials",
+          "winRate": 25.7,
+          "totalTrades": 6190,
+          "avgReturn": 21.68,
+          "tickersStudied": 483
+        },
+        {
+          "sector": "RealEstate",
+          "winRate": 22,
+          "totalTrades": 1149,
+          "avgReturn": 13.47,
+          "tickersStudied": 119
+        }
+      ],
+      "hottestSector": "Utilities",
+      "samplesAnalyzed": 4748
+    },
+    "patterns": {
+      "combos": {
+        "RSI": {
+          "wins": 1782,
+          "losses": 5181
+        },
+        "SMA": {
+          "wins": 3561,
+          "losses": 6371
+        },
+        "RSI+SMA": {
+          "wins": 293,
+          "losses": 358
+        },
+        "NoStrongSignal": {
+          "wins": 7604,
+          "losses": 17524
+        },
+        "SMA+VOL": {
+          "wins": 3915,
+          "losses": 8123
+        },
+        "VOL": {
+          "wins": 2588,
+          "losses": 5863
+        }
+      },
+      "library": [
+        {
+          "combo": "RSI+SMA",
+          "winRate": 45,
+          "totalTrades": 651,
+          "wins": 293,
+          "losses": 358
+        },
+        {
+          "combo": "SMA",
+          "winRate": 35.9,
+          "totalTrades": 9932,
+          "wins": 3561,
+          "losses": 6371
+        },
+        {
+          "combo": "SMA+VOL",
+          "winRate": 32.5,
+          "totalTrades": 12038,
+          "wins": 3915,
+          "losses": 8123
+        },
+        {
+          "combo": "VOL",
+          "winRate": 30.6,
+          "totalTrades": 8451,
+          "wins": 2588,
+          "losses": 5863
+        },
+        {
+          "combo": "NoStrongSignal",
+          "winRate": 30.3,
+          "totalTrades": 25128,
+          "wins": 7604,
+          "losses": 17524
+        },
+        {
+          "combo": "RSI",
+          "winRate": 25.6,
+          "totalTrades": 6963,
+          "wins": 1782,
+          "losses": 5181
+        }
+      ],
+      "samplesAnalyzed": 4751
+    },
+    "timing": {
+      "dayOfWeek": {
+        "1": {
+          "wins": 2913,
+          "losses": 7540
+        },
+        "2": {
+          "wins": 4183,
+          "losses": 8894
+        },
+        "3": {
+          "wins": 5119,
+          "losses": 10007
+        },
+        "4": {
+          "wins": 3124,
+          "losses": 8522
+        },
+        "5": {
+          "wins": 4151,
+          "losses": 8099
+        }
+      },
+      "month": {
+        "1": {
+          "wins": 2407,
+          "losses": 4757
+        },
+        "2": {
+          "wins": 2476,
+          "losses": 5076
+        },
+        "3": {
+          "wins": 3243,
+          "losses": 4871
+        },
+        "4": {
+          "wins": 467,
+          "losses": 490
+        },
+        "7": {
+          "wins": 2368,
+          "losses": 5212
+        },
+        "8": {
+          "wins": 1164,
+          "losses": 4572
+        },
+        "9": {
+          "wins": 2155,
+          "losses": 4636
+        },
+        "10": {
+          "wins": 1395,
+          "losses": 5303
+        },
+        "11": {
+          "wins": 1830,
+          "losses": 4024
+        },
+        "12": {
+          "wins": 1985,
+          "losses": 4121
+        }
+      },
+      "bestDayOfWeek": "Fri",
+      "bestMonth": "Apr",
+      "samplesAnalyzed": 4749
+    },
+    "deltaTheta": {
+      "dteBuckets": {
+        "21d DTE": {
+          "wins": 7176,
+          "losses": 19419,
+          "totalOptionPnl": -3290315.030000056,
+          "totalThetaBurn": 629597.8703614074,
+          "count": 26595
+        },
+        "30d DTE": {
+          "wins": 7176,
+          "losses": 19419,
+          "totalOptionPnl": -3290315.030000056,
+          "totalThetaBurn": 368731.5596456537,
+          "count": 26595
+        },
+        "45d DTE": {
+          "wins": 7176,
+          "losses": 19419,
+          "totalOptionPnl": -3290315.030000056,
+          "totalThetaBurn": 200712.0384872149,
+          "count": 26595
+        },
+        "60d DTE": {
+          "wins": 7176,
+          "losses": 19419,
+          "totalOptionPnl": -3290315.030000056,
+          "totalThetaBurn": 130366.29313146792,
+          "count": 26595
+        }
+      },
+      "holdDurationBuckets": {
+        "1-3d (quick)": {
+          "wins": 268,
+          "losses": 8906,
+          "totalOptionPnl": -3746677.2100000405,
+          "count": 9174
+        },
+        "4-7d (short)": {
+          "wins": 747,
+          "losses": 5911,
+          "totalOptionPnl": -1865329.8799999964,
+          "count": 6658
+        },
+        "13+d (long)": {
+          "wins": 5107,
+          "losses": 1369,
+          "totalOptionPnl": 2082625.5599999991,
+          "count": 6476
+        },
+        "8-12d (medium)": {
+          "wins": 1054,
+          "losses": 3233,
+          "totalOptionPnl": 239066.49999999878,
+          "count": 4287
+        }
+      },
+      "idealDTE": "21d DTE",
+      "idealDeltaRange": "0.75+ (deep ITM)",
+      "avgThetaBurnPerDay": null,
+      "bestExitReason": null,
+      "samplesAnalyzed": 4134,
+      "deltaRangeBuckets": {
+        "0.4-0.55 (ATM)": {
+          "wins": 2501,
+          "losses": 8776
+        },
+        "0.55-0.65 (target)": {
+          "wins": 4540,
+          "losses": 10257
+        },
+        "0.65-0.75 (ideal)": {
+          "wins": 93,
+          "losses": 386
+        },
+        "0.75+ (deep ITM)": {
+          "wins": 42,
+          "losses": 0
+        }
+      }
+    },
+    "momentum": {
+      "rsiBuckets": {
+        "RSI>75 (overbought)": {
+          "wins": 489,
+          "losses": 1275
+        },
+        "RSI 45-55": {
+          "wins": 1040,
+          "losses": 2970
+        },
+        "RSI 55-65": {
+          "wins": 1842,
+          "losses": 5203
+        },
+        "RSI 65-75": {
+          "wins": 1289,
+          "losses": 2760
+        },
+        "RSI<35 (oversold)": {
+          "wins": 1678,
+          "losses": 4734
+        },
+        "RSI 35-45": {
+          "wins": 817,
+          "losses": 2604
+        }
+      },
+      "trendBuckets": {
+        "Strong uptrend (5%+ above 50MA)": {
+          "wins": 3252,
+          "losses": 7000
+        },
+        "Uptrend (above 50MA)": {
+          "wins": 876,
+          "losses": 3695
+        },
+        "Downtrend (below 50MA)": {
+          "wins": 2059,
+          "losses": 5498
+        },
+        "Near 50MA (±5%)": {
+          "wins": 968,
+          "losses": 3353
+        }
+      },
+      "streakBuckets": {
+        "2-3 up days": {
+          "wins": 1789,
+          "losses": 4825
+        },
+        "1 up day": {
+          "wins": 1726,
+          "losses": 4312
+        },
+        "0 (down day)": {
+          "wins": 3067,
+          "losses": 8795
+        },
+        "4+ up days": {
+          "wins": 573,
+          "losses": 1614
+        }
+      },
+      "bestRsiRange": "RSI 65-75",
+      "bestTrend": "Strong uptrend (5%+ above 50MA)",
+      "samplesAnalyzed": 4118
+    },
+    "volume": {
+      "relVolBuckets": {
+        "1.2-1.8x (elevated)": {
+          "wins": 2132,
+          "losses": 5306
+        },
+        "<0.5x (very low)": {
+          "wins": 51,
+          "losses": 190
+        },
+        "0.8-1.2x (avg)": {
+          "wins": 2659,
+          "losses": 7762
+        },
+        "0.5-0.8x (below avg)": {
+          "wins": 1340,
+          "losses": 3245
+        },
+        "1.8-2.5x (high)": {
+          "wins": 621,
+          "losses": 1576
+        },
+        "2.5x+ (spike)": {
+          "wins": 391,
+          "losses": 1200
+        }
+      },
+      "volTrendBuckets": {
+        "Decreasing volume": {
+          "wins": 2376,
+          "losses": 6359
+        },
+        "Flat volume": {
+          "wins": 1200,
+          "losses": 4158
+        },
+        "Increasing volume": {
+          "wins": 3618,
+          "losses": 8762
+        }
+      },
+      "idealRelVol": "0.5-0.8x (below avg)",
+      "samplesAnalyzed": 4121
+    },
+    "riskReward": {
+      "rrBuckets": {
+        "R:R 1.3 (8%/10%)": {
+          "wins": 7546,
+          "losses": 19420,
+          "totalReturn": 123.07999999999991,
+          "count": 3865
+        },
+        "R:R 1.5 (8%/12%)": {
+          "wins": 7249,
+          "losses": 19220,
+          "totalReturn": 165.18999999999954,
+          "count": 3865
+        },
+        "R:R 1.9 (8%/15%)": {
+          "wins": 6964,
+          "losses": 18971,
+          "totalReturn": 210.36999999999938,
+          "count": 3835
+        },
+        "R:R 2.3 (8%/18%)": {
+          "wins": 6864,
+          "losses": 18472,
+          "totalReturn": 251.38999999999876,
+          "count": 3835
+        },
+        "R:R 2.5 (8%/20%)": {
+          "wins": 6793,
+          "losses": 18389,
+          "totalReturn": 256.99000000000024,
+          "count": 3835
+        },
+        "R:R 1.0 (10%/10%)": {
+          "wins": 7517,
+          "losses": 19323,
+          "totalReturn": 172.03999999999994,
+          "count": 3865
+        },
+        "R:R 1.2 (10%/12%)": {
+          "wins": 7220,
+          "losses": 19152,
+          "totalReturn": 211.16000000000034,
+          "count": 3865
+        },
+        "R:R 1.5 (10%/15%)": {
+          "wins": 6969,
+          "losses": 18869,
+          "totalReturn": 256.5299999999995,
+          "count": 3835
+        },
+        "R:R 1.8 (10%/18%)": {
+          "wins": 6869,
+          "losses": 18370,
+          "totalReturn": 296.2799999999986,
+          "count": 3835
+        },
+        "R:R 2.0 (10%/20%)": {
+          "wins": 6798,
+          "losses": 18287,
+          "totalReturn": 297.66999999999956,
+          "count": 3835
+        },
+        "R:R 0.8 (12%/10%)": {
+          "wins": 7517,
+          "losses": 19323,
+          "totalReturn": 166.1999999999995,
+          "count": 3865
+        },
+        "R:R 1.0 (12%/12%)": {
+          "wins": 7220,
+          "losses": 19152,
+          "totalReturn": 205.3200000000003,
+          "count": 3865
+        },
+        "R:R 1.3 (12%/15%)": {
+          "wins": 6969,
+          "losses": 18869,
+          "totalReturn": 255.50999999999954,
+          "count": 3835
+        },
+        "R:R 1.5 (12%/18%)": {
+          "wins": 6869,
+          "losses": 18370,
+          "totalReturn": 291.87999999999863,
+          "count": 3835
+        },
+        "R:R 1.7 (12%/20%)": {
+          "wins": 6798,
+          "losses": 18287,
+          "totalReturn": 293.8699999999991,
+          "count": 3835
+        },
+        "R:R 0.7 (15%/10%)": {
+          "wins": 7517,
+          "losses": 19323,
+          "totalReturn": 190.27,
+          "count": 3865
+        },
+        "R:R 0.8 (15%/12%)": {
+          "wins": 7220,
+          "losses": 19152,
+          "totalReturn": 236.62000000000037,
+          "count": 3865
+        },
+        "R:R 1.0 (15%/15%)": {
+          "wins": 6969,
+          "losses": 18869,
+          "totalReturn": 290.75999999999976,
+          "count": 3835
+        },
+        "R:R 1.2 (15%/18%)": {
+          "wins": 6869,
+          "losses": 18370,
+          "totalReturn": 327.019999999999,
+          "count": 3835
+        },
+        "R:R 1.3 (15%/20%)": {
+          "wins": 6798,
+          "losses": 18287,
+          "totalReturn": 329.05000000000035,
+          "count": 3835
+        },
+        "R:R 0.6 (18%/10%)": {
+          "wins": 7517,
+          "losses": 19323,
+          "totalReturn": 225.54999999999964,
+          "count": 3865
+        },
+        "R:R 0.7 (18%/12%)": {
+          "wins": 7220,
+          "losses": 19152,
+          "totalReturn": 273.36000000000007,
+          "count": 3865
+        },
+        "R:R 0.8 (18%/15%)": {
+          "wins": 6969,
+          "losses": 18869,
+          "totalReturn": 323.8399999999996,
+          "count": 3835
+        },
+        "R:R 1.0 (18%/18%)": {
+          "wins": 6869,
+          "losses": 18370,
+          "totalReturn": 360.09999999999883,
+          "count": 3835
+        },
+        "R:R 1.1 (18%/20%)": {
+          "wins": 6798,
+          "losses": 18287,
+          "totalReturn": 362.1299999999994,
+          "count": 3835
+        }
+      },
+      "stopSizeBuckets": {
+        "8% stop": {
+          "count": 19235,
+          "totalReturn": 1007.0199999999801,
+          "wins": 35416,
+          "losses": 94472
+        },
+        "10% stop": {
+          "count": 19235,
+          "totalReturn": 1233.6799999999848,
+          "wins": 35373,
+          "losses": 94001
+        },
+        "12% stop": {
+          "count": 19235,
+          "totalReturn": 1212.7799999999968,
+          "wins": 35373,
+          "losses": 94001
+        },
+        "15% stop": {
+          "count": 19235,
+          "totalReturn": 1373.7200000000091,
+          "wins": 35373,
+          "losses": 94001
+        },
+        "18% stop": {
+          "count": 19235,
+          "totalReturn": 1544.9800000000153,
+          "wins": 35373,
+          "losses": 94001
+        }
+      },
+      "targetSizeBuckets": {
+        "10% target": {
+          "count": 19325,
+          "totalReturn": 877.139999999976,
+          "wins": 37614,
+          "losses": 96712
+        },
+        "12% target": {
+          "count": 19325,
+          "totalReturn": 1091.649999999968,
+          "wins": 36129,
+          "losses": 95828
+        },
+        "15% target": {
+          "count": 19175,
+          "totalReturn": 1337.0100000000132,
+          "wins": 34840,
+          "losses": 94447
+        },
+        "18% target": {
+          "count": 19175,
+          "totalReturn": 1526.6700000000594,
+          "wins": 34340,
+          "losses": 91952
+        },
+        "20% target": {
+          "count": 19175,
+          "totalReturn": 1539.7100000000373,
+          "wins": 33985,
+          "losses": 91537
+        }
+      },
+      "optimalStopPct": "18% stop",
+      "optimalTargetPct": null,
+      "optimalRR": "R:R 1.2 (15%/18%)",
+      "samplesAnalyzed": 4119
+    },
+    "breakoutPatterns": {
+      "signalComboBuckets": {
+        "obv": {
+          "wins": 82,
+          "losses": 221
+        },
+        "boll+obv": {
+          "wins": 1544,
+          "losses": 4675
+        },
+        "vol+boll+obv": {
+          "wins": 2518,
+          "losses": 5543
+        },
+        "vol+obv+sr": {
+          "wins": 2153,
+          "losses": 2943
+        },
+        "none": {
+          "wins": 5024,
+          "losses": 10609
+        },
+        "sr": {
+          "wins": 1597,
+          "losses": 3699
+        },
+        "vol+boll+obv+sr": {
+          "wins": 1463,
+          "losses": 2182
+        },
+        "obv+sr": {
+          "wins": 162,
+          "losses": 381
+        },
+        "boll": {
+          "wins": 1589,
+          "losses": 3154
+        },
+        "boll+obv+sr": {
+          "wins": 1414,
+          "losses": 3021
+        },
+        "vol+boll+sr": {
+          "wins": 297,
+          "losses": 678
+        },
+        "vol+obv": {
+          "wins": 383,
+          "losses": 500
+        },
+        "boll+sr": {
+          "wins": 267,
+          "losses": 558
+        },
+        "vol+boll": {
+          "wins": 519,
+          "losses": 1293
+        },
+        "vol": {
+          "wins": 180,
+          "losses": 269
+        },
+        "vol+sr": {
+          "wins": 0,
+          "losses": 74
+        }
+      },
+      "volSignalBuckets": {
+        "<0.50 (weak)": {
+          "wins": 7746,
+          "losses": 17447
+        },
+        "0.50-0.60 (mild)": {
+          "wins": 3933,
+          "losses": 8871
+        },
+        "0.60-0.70 (moderate)": {
+          "wins": 4038,
+          "losses": 7223
+        },
+        "0.80-0.90 (very strong)": {
+          "wins": 1535,
+          "losses": 2263
+        },
+        "0.70-0.80 (strong)": {
+          "wins": 1696,
+          "losses": 3132
+        },
+        "0.90+ (extreme)": {
+          "wins": 244,
+          "losses": 864
+        }
+      },
+      "bestCombo": "vol+obv",
+      "bestVolSignal": "0.80-0.90 (very strong)",
+      "samplesAnalyzed": 4118
+    },
+    "consolidation": {
+      "rangeBuckets": {
+        "very wide (5-8%)": {
+          "wins": 5780,
+          "losses": 13990
+        },
+        "extreme (>8%)": {
+          "wins": 10999,
+          "losses": 20216
+        },
+        "wide (3-5%)": {
+          "wins": 2310,
+          "losses": 5403
+        },
+        "normal (1.5-3%)": {
+          "wins": 132,
+          "losses": 303
+        }
+      },
+      "consolidationDaysBuckets": {
+        "0-1 days (no consolidation)": {
+          "wins": 18091,
+          "losses": 37396
+        },
+        "2-3 days (brief)": {
+          "wins": 751,
+          "losses": 1614
+        },
+        "4-6 days (moderate)": {
+          "wins": 252,
+          "losses": 655
+        },
+        "11+ days (deep consolidation)": {
+          "wins": 76,
+          "losses": 105
+        },
+        "7-10 days (extended)": {
+          "wins": 51,
+          "losses": 142
+        }
+      },
+      "bestRangeWidth": "extreme (>8%)",
+      "idealConsolidationDays": "11+ days (deep consolidation)",
+      "samplesAnalyzed": 4116
+    },
+    "lastUpdated": "2026-04-06T16:59:13.541Z",
+    "totalStudiesRun": 48504
+  },
+  "researchInsights": [
+    {
+      "id": "iv_trend_direction",
+      "researchArea": "IV",
+      "finding": "IV contracting at entry correlates with higher win rate (37.1% vs 25.1%)",
+      "evidence": "4768 stocks studied",
+      "confidence": 0.9,
+      "impactScore": 0.8,
+      "discoveredAt": "2026-04-05T22:19:28.559Z",
+      "updatedAt": "2026-04-06T16:59:10.585Z"
+    },
+    {
+      "id": "greeks_ideal_delta",
+      "researchArea": "Greeks",
+      "finding": "Delta range 0.6-0.7 achieves highest win rate (36%) — consider repositioning strikes",
+      "evidence": "n=6120 trades, 4762 stocks",
+      "confidence": 0.9,
+      "impactScore": 0.36,
+      "discoveredAt": "2026-04-05T22:20:04.056Z",
+      "updatedAt": "2026-04-06T16:59:12.402Z"
+    },
+    {
+      "id": "pattern_library_size",
+      "researchArea": "Pattern",
+      "finding": "Pattern library contains 6 signal combos. Top combo: RSI+SMA (45% WR)",
+      "evidence": "4751 stocks, 6 distinct patterns",
+      "confidence": 0.7,
+      "impactScore": 0.5,
+      "discoveredAt": "2026-04-05T22:20:16.073Z",
+      "updatedAt": "2026-04-06T16:59:07.681Z"
+    },
+    {
+      "id": "greeks_optimal_hold_duration",
+      "researchArea": "Greeks",
+      "finding": "Trades held >15d achieve best avg return (+4.49%) with 85% win rate",
+      "evidence": "n=16026 trades across 4762 stocks",
+      "confidence": 0.9,
+      "impactScore": 0.22,
+      "discoveredAt": "2026-04-05T22:20:34.055Z",
+      "updatedAt": "2026-04-06T16:59:12.402Z"
+    },
+    {
+      "id": "pattern_best_combo",
+      "researchArea": "Pattern",
+      "finding": "RSI+SMA signal combo has 45% win rate (19.4pp above weakest: RSI at 25.6%)",
+      "evidence": "651 trades for best combo, 4751 stocks studied",
+      "confidence": 0.92,
+      "impactScore": 1.29,
+      "discoveredAt": "2026-04-05T22:20:46.065Z",
+      "updatedAt": "2026-04-06T16:59:07.681Z"
+    },
+    {
+      "id": "timing_best_day",
+      "researchArea": "Timing",
+      "finding": "Fri entries outperform: 33.9% win rate vs 26.8% on Thu (7.1pp difference)",
+      "evidence": "62552 total trades, 4749 stocks",
+      "confidence": 0.85,
+      "impactScore": 0.35,
+      "discoveredAt": "2026-04-05T22:20:52.124Z",
+      "updatedAt": "2026-04-06T16:59:12.115Z"
+    },
+    {
+      "id": "iv_bucket_spread",
+      "researchArea": "IV",
+      "finding": "EXTREME(>80%) IV has 39.2% win rate vs 29.2% for LOW(<30%) (10pp spread)",
+      "evidence": "n=32115 trades across 4768 stocks",
+      "confidence": 0.95,
+      "impactScore": 1,
+      "discoveredAt": "2026-04-05T22:20:58.814Z",
+      "updatedAt": "2026-04-06T16:59:10.585Z"
+    },
+    {
+      "id": "sector_hottest",
+      "researchArea": "Sector",
+      "finding": "Utilities is the hottest sector (63.6% win rate), 41.6pp ahead of weakest (RealEstate at 22%)",
+      "evidence": "4748 stocks across 11 sectors",
+      "confidence": 0.9,
+      "impactScore": 2.08,
+      "discoveredAt": "2026-04-05T22:21:10.055Z",
+      "updatedAt": "2026-04-06T16:59:04.579Z"
+    },
+    {
+      "id": "timing_best_month",
+      "researchArea": "Timing",
+      "finding": "Apr is the strongest entry month (48.8% WR), 28.5pp above weakest: Aug (20.3%)",
+      "evidence": "62552 trades across 10 months",
+      "confidence": 0.82,
+      "impactScore": 1.14,
+      "discoveredAt": "2026-04-05T22:21:22.298Z",
+      "updatedAt": "2026-04-06T16:59:12.115Z"
+    },
+    {
+      "id": "rr_optimal_stop",
+      "researchArea": "RiskReward",
+      "finding": "18% stop yields best avg return (+0.08%) — tight stops let you take more trades and preserve capital",
+      "evidence": "5 stop sizes tested, 4119 tickers",
+      "confidence": 0.88,
+      "impactScore": 0,
+      "discoveredAt": "2026-04-06T05:17:01.625Z",
+      "updatedAt": "2026-04-06T16:59:13.362Z"
+    },
+    {
+      "id": "deltaTheta_ideal_dte",
+      "researchArea": "DeltaTheta",
+      "finding": "21d DTE options yield best avg option P&L (-123.72%) with only 23.7% theta burn vs 4.9% for 60d DTE",
+      "evidence": "4134 stocks, 106380 trade samples",
+      "confidence": 0.92,
+      "impactScore": 0,
+      "discoveredAt": "2026-04-06T05:17:02.768Z",
+      "updatedAt": "2026-04-06T16:59:13.541Z"
+    },
+    {
+      "id": "deltaTheta_hold_duration",
+      "researchArea": "DeltaTheta",
+      "finding": "13+d (long) holds achieve best avg option P&L (+321.59%) — cut losers fast, let winners run short",
+      "evidence": "4134 stocks studied",
+      "confidence": 0.88,
+      "impactScore": 12.86,
+      "discoveredAt": "2026-04-06T05:17:02.768Z",
+      "updatedAt": "2026-04-06T16:59:13.541Z"
+    },
+    {
+      "id": "deltaTheta_ideal_delta",
+      "researchArea": "DeltaTheta",
+      "finding": "Delta 0.75+ (deep ITM) achieves 100% win rate — high delta options move strongly with the stock and reduce reliance on large moves",
+      "evidence": "n=42 trades, 4134 stocks",
+      "confidence": 0.9,
+      "impactScore": 1,
+      "discoveredAt": "2026-04-06T05:17:02.768Z",
+      "updatedAt": "2026-04-06T16:59:13.541Z"
+    },
+    {
+      "id": "breakout_best_combo",
+      "researchArea": "BreakoutPatterns",
+      "finding": "Signal combo [vol+obv] firing at entry → 43.4% win rate vs 0% for [vol+sr] — multiple breakout confirmations matter",
+      "evidence": "58992 trades, 4118 stocks",
+      "confidence": 0.9,
+      "impactScore": 2.89,
+      "discoveredAt": "2026-04-06T05:17:14.644Z",
+      "updatedAt": "2026-04-06T16:59:05.148Z"
+    },
+    {
+      "id": "breakout_best_vol_signal",
+      "researchArea": "BreakoutPatterns",
+      "finding": "Volatility signal at 0.80-0.90 (very strong) produces 40.4% win rate — strongest breakout entries need real momentum behind them",
+      "evidence": "n=3798 trades, 4118 stocks",
+      "confidence": 0.88,
+      "impactScore": 0.37,
+      "discoveredAt": "2026-04-06T05:17:14.644Z",
+      "updatedAt": "2026-04-06T16:59:05.148Z"
+    },
+    {
+      "id": "consolidation_range_width",
+      "researchArea": "Consolidation",
+      "finding": "extreme (>8%) pre-entry range → 35.2% win rate vs 29.2% for very wide (5-8%) — tighter setups produce cleaner breakouts",
+      "evidence": "59133 trades, 4116 stocks",
+      "confidence": 0.88,
+      "impactScore": 0.33,
+      "discoveredAt": "2026-04-06T05:17:17.459Z",
+      "updatedAt": "2026-04-06T16:59:08.497Z"
+    },
+    {
+      "id": "rr_optimal_ratio",
+      "researchArea": "RiskReward",
+      "finding": "R:R 1.2 (15%/18%) produces best avg return (+0.09%) with 27.2% win rate — discipline on the R:R matters more than win rate",
+      "evidence": "25 R:R combos tested on 4119 tickers",
+      "confidence": 0.9,
+      "impactScore": 0,
+      "discoveredAt": "2026-04-06T05:17:22.184Z",
+      "updatedAt": "2026-04-06T16:59:13.362Z"
+    },
+    {
+      "id": "momentum_trend",
+      "researchArea": "Momentum",
+      "finding": "\"Strong uptrend (5%+ above 50MA)\" entries have 31.7% win rate — trade with the trend, not against it",
+      "evidence": "n=10252 trades, 4118 stocks studied",
+      "confidence": 0.87,
+      "impactScore": 0.26,
+      "discoveredAt": "2026-04-06T05:17:25.700Z",
+      "updatedAt": "2026-04-06T16:59:06.982Z"
+    },
+    {
+      "id": "volume_ideal_relVol",
+      "researchArea": "Volume",
+      "finding": "0.5-0.8x (below avg) relative volume at entry → 29.2% win rate vs 21.2% for <0.5x (very low) — institutional interest confirms the signal",
+      "evidence": "26473 trades, 4121 stocks",
+      "confidence": 0.88,
+      "impactScore": 0.4,
+      "discoveredAt": "2026-04-06T05:17:29.087Z",
+      "updatedAt": "2026-04-06T16:59:09.520Z"
+    },
+    {
+      "id": "volume_trend",
+      "researchArea": "Volume",
+      "finding": "\"Increasing volume\" before entry produces 29.2% win rate — follow the money flow",
+      "evidence": "n=12380 trades, 4121 stocks",
+      "confidence": 0.85,
+      "impactScore": 0.24,
+      "discoveredAt": "2026-04-06T05:17:29.087Z",
+      "updatedAt": "2026-04-06T16:59:09.520Z"
+    },
+    {
+      "id": "momentum_rsi_range",
+      "researchArea": "Momentum",
+      "finding": "RSI 65-75 at entry yields 31.8% win rate vs 23.9% for RSI 35-45 — enter when momentum is building, not exhausted",
+      "evidence": "26701 trades, 4118 stocks",
+      "confidence": 0.88,
+      "impactScore": 0.4,
+      "discoveredAt": "2026-04-06T05:17:35.828Z",
+      "updatedAt": "2026-04-06T16:59:06.982Z"
+    },
+    {
+      "id": "consolidation_duration",
+      "researchArea": "Consolidation",
+      "finding": "11+ days (deep consolidation) of consolidation before entry → 42% win rate — coiled springs break harder",
+      "evidence": "n=181 trades, 4116 stocks",
+      "confidence": 0.85,
+      "impactScore": 0.37,
+      "discoveredAt": "2026-04-06T05:18:38.948Z",
+      "updatedAt": "2026-04-06T16:59:08.497Z"
+    }
+  ],
+  "activityLog": [
+    {
+      "time": "2026-04-06T16:59:13.541Z",
+      "researcher": "DeltaThetaResearcher",
+      "message": "COST: ideal DTE=21d DTE | ideal delta=0.75+ (deep ITM)"
+    },
+    {
+      "time": "2026-04-06T16:59:13.529Z",
+      "researcher": "DeltaThetaResearcher",
+      "message": "Studying COST"
+    },
+    {
+      "time": "2026-04-06T16:59:13.362Z",
+      "researcher": "RiskRewardResearcher",
+      "message": "MCD: optimal R:R=R:R 1.2 (15%/18%) | 25 combos tested"
+    },
+    {
+      "time": "2026-04-06T16:59:13.080Z",
+      "researcher": "RiskRewardResearcher",
+      "message": "Studying MCD"
+    },
+    {
+      "time": "2026-04-06T16:59:12.402Z",
+      "researcher": "GreeksResearcher",
+      "message": "LULU: delta buckets updated | ideal range 0.6-0.7"
+    },
+    {
+      "time": "2026-04-06T16:59:12.390Z",
+      "researcher": "GreeksResearcher",
+      "message": "Studying LULU"
+    },
+    {
+      "time": "2026-04-06T16:59:12.115Z",
+      "researcher": "TimingResearcher",
+      "message": "UAL: best day Fri, best month Apr"
+    },
+    {
+      "time": "2026-04-06T16:59:12.103Z",
+      "researcher": "TimingResearcher",
+      "message": "Studying UAL"
+    },
+    {
+      "time": "2026-04-06T16:59:10.585Z",
+      "researcher": "IVResearcher",
+      "message": "MELI: 17 trades analyzed | avgIVEntry=38.7%"
+    },
+    {
+      "time": "2026-04-06T16:59:10.573Z",
+      "researcher": "IVResearcher",
+      "message": "Studying MELI"
+    },
+    {
+      "time": "2026-04-06T16:59:09.520Z",
+      "researcher": "VolumeResearcher",
+      "message": "SLB: ideal rel-vol=0.5-0.8x (below avg) | 6 trades analyzed"
+    },
+    {
+      "time": "2026-04-06T16:59:09.508Z",
+      "researcher": "VolumeResearcher",
+      "message": "Studying SLB"
+    },
+    {
+      "time": "2026-04-06T16:59:08.497Z",
+      "researcher": "ConsolidationResearcher",
+      "message": "SCHW: best range=extreme (>8%) | best consol=11+ days (deep consolidation)"
+    },
+    {
+      "time": "2026-04-06T16:59:08.486Z",
+      "researcher": "ConsolidationResearcher",
+      "message": "Studying SCHW"
+    },
+    {
+      "time": "2026-04-06T16:59:07.681Z",
+      "researcher": "PatternResearcher",
+      "message": "CLF: 21 combos tagged | top pattern: RSI+SMA (45%)"
+    },
+    {
+      "time": "2026-04-06T16:59:07.581Z",
+      "researcher": "PatternResearcher",
+      "message": "Studying CLF"
+    },
+    {
+      "time": "2026-04-06T16:59:06.982Z",
+      "researcher": "MomentumResearcher",
+      "message": "AA: best RSI=RSI 65-75 | best trend: Strong uptrend (5%+ above 50MA)"
+    },
+    {
+      "time": "2026-04-06T16:59:06.970Z",
+      "researcher": "MomentumResearcher",
+      "message": "Studying AA"
+    },
+    {
+      "time": "2026-04-06T16:59:05.148Z",
+      "researcher": "BreakoutPatternResearcher",
+      "message": "EL: best combo=vol+obv | best vol signal=0.80-0.90 (very strong)"
+    },
+    {
+      "time": "2026-04-06T16:59:05.125Z",
+      "researcher": "BreakoutPatternResearcher",
+      "message": "Studying EL"
+    },
+    {
+      "time": "2026-04-06T16:59:04.579Z",
+      "researcher": "SectorResearcher",
+      "message": "LUV (Industrials): win rate 20% | hot sector: Utilities"
+    },
+    {
+      "time": "2026-04-06T16:59:04.564Z",
+      "researcher": "SectorResearcher",
+      "message": "Studying LUV (Industrials)"
+    },
+    {
+      "time": "2026-04-06T16:59:03.404Z",
+      "researcher": "DeltaThetaResearcher",
+      "message": "AMAT: ideal DTE=21d DTE | ideal delta=0.75+ (deep ITM)"
+    },
+    {
+      "time": "2026-04-06T16:59:03.388Z",
+      "researcher": "DeltaThetaResearcher",
+      "message": "Studying AMAT"
+    },
+    {
+      "time": "2026-04-06T16:59:03.286Z",
+      "researcher": "RiskRewardResearcher",
+      "message": "NFLX: optimal R:R=R:R 1.2 (15%/18%) | 25 combos tested"
+    },
+    {
+      "time": "2026-04-06T16:59:02.999Z",
+      "researcher": "RiskRewardResearcher",
+      "message": "Studying NFLX"
+    },
+    {
+      "time": "2026-04-06T16:59:02.263Z",
+      "researcher": "GreeksResearcher",
+      "message": "MMM: delta buckets updated | ideal range 0.6-0.7"
+    },
+    {
+      "time": "2026-04-06T16:59:02.252Z",
+      "researcher": "GreeksResearcher",
+      "message": "Studying MMM"
+    },
+    {
+      "time": "2026-04-06T16:59:01.995Z",
+      "researcher": "TimingResearcher",
+      "message": "DXCM: best day Fri, best month Apr"
+    },
+    {
+      "time": "2026-04-06T16:59:01.984Z",
+      "researcher": "TimingResearcher",
+      "message": "Studying DXCM"
+    },
+    {
+      "time": "2026-04-06T16:58:59.829Z",
+      "researcher": "IVResearcher",
+      "message": "CHTR: 13 trades analyzed | avgIVEntry=38.8%"
+    },
+    {
+      "time": "2026-04-06T16:58:59.817Z",
+      "researcher": "IVResearcher",
+      "message": "Studying CHTR"
+    },
+    {
+      "time": "2026-04-06T16:58:59.441Z",
+      "researcher": "VolumeResearcher",
+      "message": "APP: ideal rel-vol=0.5-0.8x (below avg) | 12 trades analyzed"
+    },
+    {
+      "time": "2026-04-06T16:58:59.429Z",
+      "researcher": "VolumeResearcher",
+      "message": "Studying APP"
+    },
+    {
+      "time": "2026-04-06T16:58:58.418Z",
+      "researcher": "ConsolidationResearcher",
+      "message": "WMT: best range=extreme (>8%) | best consol=11+ days (deep consolidation)"
+    },
+    {
+      "time": "2026-04-06T16:58:58.406Z",
+      "researcher": "ConsolidationResearcher",
+      "message": "Studying WMT"
+    },
+    {
+      "time": "2026-04-06T16:58:57.559Z",
+      "researcher": "PatternResearcher",
+      "message": "GE: 13 combos tagged | top pattern: RSI+SMA (45%)"
+    },
+    {
+      "time": "2026-04-06T16:58:57.485Z",
+      "researcher": "PatternResearcher",
+      "message": "Studying GE"
+    },
+    {
+      "time": "2026-04-06T16:58:56.883Z",
+      "researcher": "MomentumResearcher",
+      "message": "TSLA: best RSI=RSI 65-75 | best trend: Strong uptrend (5%+ above 50MA)"
+    },
+    {
+      "time": "2026-04-06T16:58:56.872Z",
+      "researcher": "MomentumResearcher",
+      "message": "Studying TSLA"
+    },
+    {
+      "time": "2026-04-06T16:58:55.027Z",
+      "researcher": "BreakoutPatternResearcher",
+      "message": "GOOGL: best combo=vol+obv | best vol signal=0.80-0.90 (very strong)"
+    },
+    {
+      "time": "2026-04-06T16:58:55.003Z",
+      "researcher": "BreakoutPatternResearcher",
+      "message": "Studying GOOGL"
+    },
+    {
+      "time": "2026-04-06T16:58:54.462Z",
+      "researcher": "SectorResearcher",
+      "message": "GOOGL (Technology): win rate 50% | hot sector: Utilities"
+    },
+    {
+      "time": "2026-04-06T16:58:54.451Z",
+      "researcher": "SectorResearcher",
+      "message": "Studying GOOGL (Technology)"
+    },
+    {
+      "time": "2026-04-06T16:58:53.582Z",
+      "researcher": "DeltaThetaResearcher",
+      "message": "Fetch failed for SQ: No data found, symbol may be delisted"
+    },
+    {
+      "time": "2026-04-06T16:58:52.987Z",
+      "researcher": "DeltaThetaResearcher",
+      "message": "Studying SQ"
+    },
+    {
+      "time": "2026-04-06T16:58:52.642Z",
+      "researcher": "RiskRewardResearcher",
+      "message": "META: optimal R:R=R:R 1.2 (15%/18%) | 25 combos tested"
+    },
+    {
+      "time": "2026-04-06T16:58:52.353Z",
+      "researcher": "RiskRewardResearcher",
+      "message": "Studying META"
+    },
+    {
+      "time": "2026-04-06T16:58:52.100Z",
+      "researcher": "GreeksResearcher",
+      "message": "NVDA: delta buckets updated | ideal range 0.6-0.7"
+    },
+    {
+      "time": "2026-04-06T16:58:52.093Z",
+      "researcher": "GreeksResearcher",
+      "message": "Studying NVDA"
+    },
+    {
+      "time": "2026-04-06T16:58:51.917Z",
+      "researcher": "TimingResearcher",
+      "message": "MS: best day Fri, best month Apr"
+    },
+    {
+      "time": "2026-04-06T16:58:51.901Z",
+      "researcher": "TimingResearcher",
+      "message": "Studying MS"
+    },
+    {
+      "time": "2026-04-06T16:58:49.728Z",
+      "researcher": "IVResearcher",
+      "message": "PANW: 15 trades analyzed | avgIVEntry=39.4%"
+    },
+    {
+      "time": "2026-04-06T16:58:49.716Z",
+      "researcher": "IVResearcher",
+      "message": "Studying PANW"
+    },
+    {
+      "time": "2026-04-06T16:58:49.284Z",
+      "researcher": "VolumeResearcher",
+      "message": "META: ideal rel-vol=0.5-0.8x (below avg) | 8 trades analyzed"
+    },
+    {
+      "time": "2026-04-06T16:58:49.273Z",
+      "researcher": "VolumeResearcher",
+      "message": "Studying META"
+    },
+    {
+      "time": "2026-04-06T16:58:48.325Z",
+      "researcher": "ConsolidationResearcher",
+      "message": "PSX: best range=extreme (>8%) | best consol=11+ days (deep consolidation)"
+    },
+    {
+      "time": "2026-04-06T16:58:48.312Z",
+      "researcher": "ConsolidationResearcher",
+      "message": "Studying PSX"
+    },
+    {
+      "time": "2026-04-06T16:58:47.494Z",
+      "researcher": "PatternResearcher",
+      "message": "ARM: 18 combos tagged | top pattern: RSI+SMA (45%)"
+    },
+    {
+      "time": "2026-04-06T16:58:47.390Z",
+      "researcher": "PatternResearcher",
+      "message": "Studying ARM"
+    },
+    {
+      "time": "2026-04-06T16:58:46.806Z",
+      "researcher": "MomentumResearcher",
+      "message": "V: best RSI=RSI 65-75 | best trend: Strong uptrend (5%+ above 50MA)"
+    },
+    {
+      "time": "2026-04-06T16:58:46.794Z",
+      "researcher": "MomentumResearcher",
+      "message": "Studying V"
+    },
+    {
+      "time": "2026-04-06T16:58:44.893Z",
+      "researcher": "BreakoutPatternResearcher",
+      "message": "BNTX: best combo=vol+obv | best vol signal=0.80-0.90 (very strong)"
+    },
+    {
+      "time": "2026-04-06T16:58:44.870Z",
+      "researcher": "BreakoutPatternResearcher",
+      "message": "Studying BNTX"
+    },
+    {
+      "time": "2026-04-06T16:58:44.337Z",
+      "researcher": "SectorResearcher",
+      "message": "LUV (Industrials): win rate 20% | hot sector: Utilities"
+    },
+    {
+      "time": "2026-04-06T16:58:44.322Z",
+      "researcher": "SectorResearcher",
+      "message": "Studying LUV (Industrials)"
+    },
+    {
+      "time": "2026-04-06T16:58:42.891Z",
+      "researcher": "DeltaThetaResearcher",
+      "message": "REGN: ideal DTE=21d DTE | ideal delta=0.75+ (deep ITM)"
+    },
+    {
+      "time": "2026-04-06T16:58:42.880Z",
+      "researcher": "DeltaThetaResearcher",
+      "message": "Studying REGN"
+    },
+    {
+      "time": "2026-04-06T16:58:42.538Z",
+      "researcher": "RiskRewardResearcher",
+      "message": "ICE: optimal R:R=R:R 1.2 (15%/18%) | 25 combos tested"
+    },
+    {
+      "time": "2026-04-06T16:58:42.255Z",
+      "researcher": "RiskRewardResearcher",
+      "message": "Studying ICE"
+    },
+    {
+      "time": "2026-04-06T16:58:41.992Z",
+      "researcher": "GreeksResearcher",
+      "message": "MA: delta buckets updated | ideal range 0.6-0.7"
+    },
+    {
+      "time": "2026-04-06T16:58:41.981Z",
+      "researcher": "GreeksResearcher",
+      "message": "Studying MA"
+    },
+    {
+      "time": "2026-04-06T16:58:41.197Z",
+      "researcher": "TimingResearcher",
+      "message": "AAPL: best day Fri, best month Apr"
+    },
+    {
+      "time": "2026-04-06T16:58:41.186Z",
+      "researcher": "TimingResearcher",
+      "message": "Studying AAPL"
+    },
+    {
+      "time": "2026-04-06T16:58:39.589Z",
+      "researcher": "IVResearcher",
+      "message": "SHOP: 14 trades analyzed | avgIVEntry=41.2%"
+    },
+    {
+      "time": "2026-04-06T16:58:39.577Z",
+      "researcher": "IVResearcher",
+      "message": "Studying SHOP"
+    },
+    {
+      "time": "2026-04-06T16:58:39.153Z",
+      "researcher": "VolumeResearcher",
+      "message": "BA: ideal rel-vol=0.5-0.8x (below avg) | 9 trades analyzed"
+    },
+    {
+      "time": "2026-04-06T16:58:39.141Z",
+      "researcher": "VolumeResearcher",
+      "message": "Studying BA"
+    },
+    {
+      "time": "2026-04-06T16:58:37.986Z",
+      "researcher": "ConsolidationResearcher",
+      "message": "MRVL: best range=extreme (>8%) | best consol=11+ days (deep consolidation)"
+    },
+    {
+      "time": "2026-04-06T16:58:37.974Z",
+      "researcher": "ConsolidationResearcher",
+      "message": "Studying MRVL"
+    },
+    {
+      "time": "2026-04-06T16:58:37.385Z",
+      "researcher": "PatternResearcher",
+      "message": "AMZN: 15 combos tagged | top pattern: RSI+SMA (45.1%)"
+    },
+    {
+      "time": "2026-04-06T16:58:37.298Z",
+      "researcher": "PatternResearcher",
+      "message": "Studying AMZN"
+    },
+    {
+      "time": "2026-04-06T16:58:36.655Z",
+      "researcher": "MomentumResearcher",
+      "message": "LMT: best RSI=RSI 65-75 | best trend: Strong uptrend (5%+ above 50MA)"
+    },
+    {
+      "time": "2026-04-06T16:58:36.644Z",
+      "researcher": "MomentumResearcher",
+      "message": "Studying LMT"
+    },
+    {
+      "time": "2026-04-06T16:58:34.818Z",
+      "researcher": "BreakoutPatternResearcher",
+      "message": "LLY: best combo=vol+obv | best vol signal=0.80-0.90 (very strong)"
+    },
+    {
+      "time": "2026-04-06T16:58:34.792Z",
+      "researcher": "BreakoutPatternResearcher",
+      "message": "Studying LLY"
+    },
+    {
+      "time": "2026-04-06T16:58:33.533Z",
+      "researcher": "SectorResearcher",
+      "message": "LRCX (Technology): win rate 18.8% | hot sector: Utilities"
+    },
+    {
+      "time": "2026-04-06T16:58:33.521Z",
+      "researcher": "SectorResearcher",
+      "message": "Studying LRCX (Technology)"
+    },
+    {
+      "time": "2026-04-06T16:58:32.776Z",
+      "researcher": "DeltaThetaResearcher",
+      "message": "MS: ideal DTE=21d DTE | ideal delta=0.75+ (deep ITM)"
+    },
+    {
+      "time": "2026-04-06T16:58:32.764Z",
+      "researcher": "DeltaThetaResearcher",
+      "message": "Studying MS"
+    },
+    {
+      "time": "2026-04-06T16:58:32.325Z",
+      "researcher": "RiskRewardResearcher",
+      "message": "NVDA: optimal R:R=R:R 1.2 (15%/18%) | 25 combos tested"
+    },
+    {
+      "time": "2026-04-06T16:58:32.172Z",
+      "researcher": "RiskRewardResearcher",
+      "message": "Studying NVDA"
+    },
+    {
+      "time": "2026-04-06T16:58:31.907Z",
+      "researcher": "GreeksResearcher",
+      "message": "CAT: delta buckets updated | ideal range 0.6-0.7"
+    },
+    {
+      "time": "2026-04-06T16:58:31.896Z",
+      "researcher": "GreeksResearcher",
+      "message": "Studying CAT"
+    },
+    {
+      "time": "2026-04-06T16:58:31.054Z",
+      "researcher": "TimingResearcher",
+      "message": "NOC: best day Fri, best month Apr"
+    },
+    {
+      "time": "2026-04-06T16:58:31.043Z",
+      "researcher": "TimingResearcher",
+      "message": "Studying NOC"
+    },
+    {
+      "time": "2026-04-06T16:58:29.446Z",
+      "researcher": "IVResearcher",
+      "message": "CLF: 21 trades analyzed | avgIVEntry=39.0%"
+    },
+    {
+      "time": "2026-04-06T16:58:29.435Z",
+      "researcher": "IVResearcher",
+      "message": "Studying CLF"
+    },
+    {
+      "time": "2026-04-06T16:58:29.016Z",
+      "researcher": "VolumeResearcher",
+      "message": "ARM: ideal rel-vol=0.5-0.8x (below avg) | 9 trades analyzed"
+    },
+    {
+      "time": "2026-04-06T16:58:29.005Z",
+      "researcher": "VolumeResearcher",
+      "message": "Studying ARM"
+    }
+  ],
+  "savedAt": "2026-04-06T16:59:13.542Z"
+}
